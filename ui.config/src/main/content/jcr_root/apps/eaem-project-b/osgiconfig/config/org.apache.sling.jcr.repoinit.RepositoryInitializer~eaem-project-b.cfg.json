@@ -1,0 +1,7 @@
+{
+    "scripts": [
+        "create path (sling:OrderedFolder) /content/dam/eaem-project-b",
+        "create path (nt:unstructured) /content/dam/eaem-project-b/jcr:content",
+        "set properties on /content/dam/eaem-project-b/jcr:content\n  set cq:conf{String} to /conf/eaem-project-b\n  set jcr:title{String} to \"AEM GIT Sub Module Project B\"\nend"
+    ]
+}
